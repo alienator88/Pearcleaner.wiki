@@ -5,7 +5,7 @@ This guide documents the currently available deep link actions supported by `Pea
 ---
 
 ### `openPearcleaner`
-- **Description**: Opens the `Pearcleaner` app.
+- **Description**: Opens the `Pearcleaner` app on the main Applications page.
 - **Example**:
   ```plaintext
   pear://openPearcleaner
