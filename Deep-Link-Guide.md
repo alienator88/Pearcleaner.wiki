@@ -34,10 +34,10 @@ This guide documents the currently available deep link actions supported by `Pea
 ### `uninstallApp`
 - **Description**: Uninstalls an app by its name or path.
 - **Query Parameters**:
-  - `name` (optional): Name of the app to uninstall (case-insensitive).
-  - `path` (optional): File path to the app.
+  - `name`: Name of the app to uninstall (case-insensitive).
+  - `path`: File path to the app.
   - `matchType` (optional): Determines how to match the app name. Valid values are:
-    - `exact`: Match the name exactly.
+    - `exact`: Match the name exactly. This is used by default if matchType is not provided.
     - `contains`: Match the name partially.
 - **Examples**:
   - Uninstall app by exact name:
@@ -70,7 +70,7 @@ This guide documents the currently available deep link actions supported by `Pea
     ```
   - Search for an environment:
     ```plaintext
-    pear://checkDevEnv?name=envName
+    pear://checkDevEnv?name=xcode
     ```
 
 ### `checkUpdates`
