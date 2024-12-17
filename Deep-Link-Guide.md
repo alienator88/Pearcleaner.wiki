@@ -1,4 +1,4 @@
-# Deep Link Guide
+---
 
 This guide documents the currently available deep link actions supported by `Pearcleaner`. Use these links to trigger specific actions or navigate within the app programmatically.
 
