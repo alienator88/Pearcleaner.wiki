@@ -73,6 +73,36 @@ This guide documents the currently available deep link actions supported by `Pea
     pear://checkDevEnv?name=xcode
     ```
 
+### `appsPaths`
+- **Description**: Adds or removes a folder path where to check for .app bundles. Only folder paths are supported.
+- **Query Parameters**:
+  - `add` or `remove` (required): Specifies the action to perform.
+  - `path` (required): The full path to the folder.
+- **Examples**:
+  - Add a folder path:
+    ```plaintext
+    pear://appsPaths?add&path=/Users/USER/Applications
+    ```
+  - Remove a folder path:
+    ```plaintext
+    pear://appsPaths?remove&path=/Users/USER/Applications
+    ```
+
+### `orphanedPaths`
+- **Description**: Adds or removes a path to exclude from orphaned files search. Supports both files and folders.
+- **Query Parameters**:
+  - `add` or `remove` (required): Specifies the action to perform.
+  - `path` (required): The full path to the file or folder.
+- **Examples**:
+  - Add a file or folder path:
+    ```plaintext
+    pear://orphanedPaths?add&path=/Users/USER/Documents/file_to_exclude.txt
+    ```
+  - Remove a file or folder path:
+    ```plaintext
+    pear://orphanedPaths?remove&path=/Users/USER/Documents/file_to_exclude.txt
+    ```
+
 ### `checkUpdates`
 - **Description**: Checks for updates and displays the update dialog if available.
 - **Example**:
