@@ -93,7 +93,7 @@ This guide documents the currently available deep link actions supported by `Pea
 
 ---
 
-## Notes
+## Information
 - **URL Format**: Deep links must follow the format:  
   ```plaintext
   pear://<action>?<queryParameters>&<optionals>
