@@ -73,11 +73,11 @@ This guide documents the currently available deep link actions supported by `Pea
     pear://checkDevEnv?name=xcode
     ```
 
-### `appThinning`
-- **Description**: Opens the "Thinning" page.
+### `appLipo`
+- **Description**: Opens the "Lipo" page.
 - **Example**:
   ```plaintext
-  pear://appThinning
+  pear://appLipo
 
 ### `appsPaths`
 - **Description**: Adds or removes a folder path where to check for .app bundles. Only folder paths are supported.
